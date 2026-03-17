@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="assets/logo_report.png" alt="Moodcast logo" width="220">
+  <img src=".github/assets/logo.png" alt="Moodcast logo" width="220">
 </p>
 
 <h1 align="center">Moodcast</h1>
